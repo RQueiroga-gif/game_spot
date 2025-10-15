@@ -1,0 +1,14 @@
+// ARQUIVO: meu-frontend/src/App.js
+
+import React from 'react';
+import Template from './Template';
+
+function App() {
+  return (
+    <div className="App">
+      <Template />
+    </div>
+  );
+}
+
+export default App;
